@@ -1,0 +1,9 @@
+# recon-pipeline Python dependencies
+# All modules use stdlib only — no external pip packages required at runtime.
+# This file exists for optional future extensions.
+
+# optional: colorama for Windows color support
+# colorama>=0.4.6
+
+# optional: requests as httpx fallback (not used by default)
+# requests>=2.31.0

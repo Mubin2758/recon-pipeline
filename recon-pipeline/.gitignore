@@ -1,0 +1,42 @@
+# recon-pipeline .gitignore
+
+# output data — never commit scan results
+reports/
+output/
+*.txt.bak
+
+# python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# secrets — never commit these
+*.env
+.env
+config.yaml
+api_keys.txt
+credentials.*
+
+# temp files
+/tmp/
+*.tmp
+*.log
+_subfinder.txt
+_amass.txt
